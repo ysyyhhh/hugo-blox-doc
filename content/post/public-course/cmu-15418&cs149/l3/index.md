@@ -1,7 +1,7 @@
 ---
 title: 'Abstraction vs implementation'
 date: 2024-03-01
-lastmod: 2026-12-07
+lastmod: 2026-12-08
 author: ['Ysyy']
 categories: ['']
 tags: ['cmu-15418&cs149']
