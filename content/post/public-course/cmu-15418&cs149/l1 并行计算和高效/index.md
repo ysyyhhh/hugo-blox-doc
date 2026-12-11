@@ -1,7 +1,7 @@
 ---
 title: 'Why parallelism? Why efficiency?'
 date: 2024-03-01
-lastmod: 2026-12-09
+lastmod: 2026-12-11
 author: ['Ysyy']
 categories: ['']
 tags: ['cmu-15418&cs149']
