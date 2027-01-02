@@ -1,7 +1,7 @@
 ---
 title: '杂'
 date: 2024-05-11
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 author: ['Ysyy']
 categories: ['']
 tags: ['qa']
